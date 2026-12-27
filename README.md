@@ -32,15 +32,19 @@ I also fix bugs in widely used open-source AI tooling — **six merged PRs** acr
 </td>
 <td width="45%" valign="top">
 
-### ⚡ &nbsp;Now
+### ⚡ &nbsp;Most recently
 
-**Research Assistant**<br/>
-Prof. Bradley Lehman's group — Dept. of Electrical & Computer Engineering, Northeastern<br/>
-<sub>Sep 2026 – present</sub>
+**AI Engineer (Part-time)** — Doble-Megger<br/>
+<sub>Oct 2026 – Dec 2026</sub>
 
-Supporting an industry-sponsored research collaboration on **utility asset data**: building pipelines for asset condition data and applying retrieval and evaluation methods to power systems data.
+Developed RAG agents on **Microsoft Foundry** over SharePoint, Azure SQL, Teams and Microsoft 365 data for manufacturing, sales and service teams, and researched transformer health on Doble data.
 
-Working with de-identified asset data under a **controlled-access model**, so the research team can use industry datasets without exposing identifying information.
+**Research Assistant** — Prof. Bradley Lehman's group, Dept. of Electrical & Computer Engineering, Northeastern<br/>
+<sub>Sep 2026 – Dec 2026</sub>
+
+Supported an industry-sponsored research collaboration on **utility asset data**: built pipelines for asset condition data and applied retrieval and evaluation methods, working with de-identified data under a controlled-access model.
+
+<sub>Both roles ended December 20, 2026.</sub>
 
 🎓 &nbsp;**MS, AI Systems Engineering** — Northeastern, Dec 2026<br/>
 📍 &nbsp;Boston, MA
@@ -58,7 +62,7 @@ Working with de-identified asset data under a **controlled-access model**, so th
 <td width="100%" valign="top">
 
 ### Doble Engineering *(ESCO Technologies)* — AI Engineer, Co-op
-<sub>**Jan 2026 – Sep 2026** · Marlborough, MA · *the industry half of the research collaboration I now support from Northeastern*</sub>
+<sub>**Jan 2026 – Sep 2026** · Marlborough, MA · *the industry half of the research collaboration I later supported from Northeastern*</sub>
 
 Engineered AI systems across the stack for enterprise **power-grid diagnostics on Azure** — document intelligence, agentic AI, and production ML.
 
@@ -109,7 +113,7 @@ Engineered AI systems across the stack for enterprise **power-grid diagnostics o
 
 ### 🧠 &nbsp;[Laya](https://github.com/NandhaKishorM/laya)
 
-![Stars](https://img.shields.io/badge/stars-32k%2B-181717?style=flat-square&logo=github&logoColor=white)
+![Stars](https://img.shields.io/badge/stars-36k%2B-181717?style=flat-square&logo=github&logoColor=white)
 ![License](https://img.shields.io/badge/license-Apache--2.0-555555?style=flat-square)
 ![Merged PRs](https://img.shields.io/badge/merged%20PRs-5-8957E5?style=flat-square&logo=github&logoColor=white)
 
@@ -132,7 +136,7 @@ Follow-ups, each pinned by a regression test that failed on the old code:
 
 ### 🔍 &nbsp;[rea](https://github.com/morluto/rea)
 
-![Stars](https://img.shields.io/badge/stars-205k%2B-181717?style=flat-square&logo=github&logoColor=white)
+![Stars](https://img.shields.io/badge/stars-511k%2B-181717?style=flat-square&logo=github&logoColor=white)
 ![License](https://img.shields.io/badge/license-MIT-555555?style=flat-square)
 ![Merged PRs](https://img.shields.io/badge/merged%20PRs-1-8957E5?style=flat-square&logo=github&logoColor=white)
 
@@ -152,6 +156,28 @@ Made both tools select exactly one slice with a shared preference order, covered
 ## 📦 &nbsp;Projects
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+### 📑 &nbsp;[Spec Review Copilot](https://github.com/hemanthrayuduu/spec-review)
+<sub>`Azure OpenAI` `Azure AI Search` `Document Intelligence` `FastAPI` `Streamlit` · **[live demo](https://spec-review-copilot.netlify.app)**</sub>
+
+Reads a whole municipal bid package, **quotes each requirement with its page**, checks it against a manufacturer's product data, and drafts the compliance matrix and exceptions letter for an engineer to approve.
+
+Code rejects any quote that isn't on its cited page. On a held-out synthetic bid package it found **95% of the requirements**; it favors recall, so the engineer also dismisses extras.
+
+</td>
+<td width="50%" valign="top">
+
+### 🕸️ &nbsp;[PHMSA Knowledge Graph](https://github.com/hemanthrayuduu/phmsa-knowledge-graph)
+<sub>`Neo4j` `GraphRAG` `MCP` `Claude` `RDF / OWL / SHACL` · **[live demo](https://hemanthrayuduu.github.io/phmsa-knowledge-graph/)**</sub>
+
+Joins public U.S. pipeline safety data into one graph: **8,062 incidents, 5,089 enforcement cases**, pipe mileage and the federal rules they cite.
+
+Claude agents use a **22-tool MCP server** to answer questions and draft inspection briefs, and code removes any claim that fails a check against its cited records. The agents scored about 0.92 on an 80-question development benchmark.
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
@@ -267,11 +293,12 @@ Paste in complex text and get back a simple, jargon-free explanation a five-year
 <td valign="middle"><b>RAG & Retrieval</b></td>
 <td>
 
+![Neo4j](https://img.shields.io/badge/Neo4j-4581C3?style=flat-square&logo=neo4j&logoColor=white)
 ![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=flat-square)
 ![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6B6B?style=flat-square)
 ![Weaviate](https://img.shields.io/badge/Weaviate-00C29A?style=flat-square)
 
-<sub>hybrid retrieval · semantic search · reranking · embedding optimization · citation-grounded answers</sub>
+<sub>GraphRAG · hybrid retrieval · semantic search · reranking · embedding optimization · citation-grounded answers</sub>
 
 </td>
 </tr>
@@ -357,7 +384,7 @@ Paste in complex text and get back a simple, jargon-free explanation a five-year
 </tr>
 </table>
 
-<sub>**Currently exploring:** GraphRAG · LangGraph</sub>
+<sub>**Currently exploring:** LangGraph</sub>
 
 <br/>
 
@@ -368,7 +395,7 @@ Paste in complex text and get back a simple, jargon-free explanation a five-year
 ## 🎓 &nbsp;Education
 
 **Northeastern University** — Boston, MA<br/>
-*Master of Science in AI Systems Engineering* · GPA 3.7 · <sub>Sep 2024 – Dec 2026 (expected)</sub>
+*Master of Science in AI Systems Engineering* · GPA 3.7 · <sub>Sep 2024 – Dec 2026</sub>
 
 <sub>Data Science Engineering · NLP Methods & Tools · Knowledge Graphs with GenAI and Graph DB</sub>
 
@@ -380,17 +407,17 @@ Paste in complex text and get back a simple, jargon-free explanation a five-year
 
 ## 📜 &nbsp;Certifications & awards
 
+[![GH-600](https://img.shields.io/badge/GitHub%20Certified-Agentic%20AI%20Developer%20(GH--600)-181717?style=flat-square&logo=github&logoColor=white)](https://learn.microsoft.com/api/credentials/share/en-us/HemanthRayudu-1178/B2D5A070CEE5A331?sharingId=972A5C3E30072322)
+
+[![Azure Databricks Platform Architect](https://img.shields.io/badge/Databricks-Azure%20Platform%20Architect-FF3621?style=flat-square&logo=databricks&logoColor=white)](https://credentials.databricks.com/0f1c5923-42f4-4178-8cf8-b9bba43985de#acc.JUfcDCkd)
+
+[![Neo4j & Generative AI Certification](https://img.shields.io/badge/Neo4j-Generative%20AI%20Certification-4581C3?style=flat-square&logo=neo4j&logoColor=white)](https://graphacademy.neo4j.com/c/102e2467-4071-407c-9fc6-e9b3510b1937)
+
 [![Hugging Face Agents](https://img.shields.io/badge/Hugging%20Face-Agents-FFD21E?style=flat-square&logo=huggingface&logoColor=black)](https://drive.google.com/file/d/1ul2iQTv2uEwnt7n0GUHHs87-FlT97OD2/view?usp=drive_link)
 
 [![Hugging Face MCP](https://img.shields.io/badge/Hugging%20Face-Model%20Context%20Protocol-FFD21E?style=flat-square&logo=huggingface&logoColor=black)](https://drive.google.com/file/d/1CNQzOBmOCqKnkHAhkR1L39B82iH-Snba/view?usp=sharing)
 
 [![TCS Excellence Awards](https://img.shields.io/badge/TCS-Excellence%20Awards-1F4E9C?style=flat-square)](https://drive.google.com/drive/folders/1OJcDeXo4CXrelX_kxLu_AW2AQrpGBvLq?usp=drive_link)
-
-![AI-103](https://img.shields.io/badge/Microsoft-Azure%20AI%20Apps%20%26%20Agents%20Associate%20(AI--103)-0078D4?style=flat-square)
-
-![GH-600](https://img.shields.io/badge/GitHub-Agentic%20AI%20Systems%20(GH--600)-181717?style=flat-square&logo=github&logoColor=white)
-
-<sub>*AI-103 and GH-600 in progress.*</sub>
 
 </td>
 </tr>
