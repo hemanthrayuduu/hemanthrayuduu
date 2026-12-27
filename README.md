@@ -21,9 +21,9 @@ RAG pipelines, multi-agent architectures, and generative AI infrastructure on Az
 
 ### 👋 &nbsp;Who I am
 
-Three-plus years building AI that runs in production, not in notebooks — from threat-detection systems to power-grid diagnostic intelligence.
+Three-plus years building AI that runs in production, not in notebooks — most recently power-grid diagnostic intelligence.
 
-I've shipped a threat-detection service scoring **500K security events a day**, a no-code ML platform that customer teams trained their own models on, and a six-layer medallion architecture on Azure Databricks serving controlled academic access to utility asset data.
+I've shipped a no-code ML platform that customer teams trained their own models on, and a six-layer medallion architecture on Azure Databricks serving controlled academic access to utility asset data.
 
 Lately my work sits where **retrieval, agents, and document intelligence** meet — grounded RAG with real citations, multi-agent orchestration on the Microsoft AI stack, domain fine-tuning, and the unglamorous pipeline and evaluation work that decides whether any of it survives contact with users.
 
